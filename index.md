@@ -35,6 +35,14 @@ Welcome! This site hosts the privacy policies and terms of service (ToS) for var
 ## Available Policies
 
 <div class="card">
+  <h2>Cravings</h2>
+  <ul>
+    <li><a href="{{ site.baseurl }}/Cravings/privacy-policy.html">Privacy Policy</a></li>
+    <li><a href="{{ site.baseurl }}/Cravings/terms-of-service.html">Terms of Service</a></li>
+  </ul>
+</div>
+
+<div class="card">
   <h2>Questly</h2>
   <ul>
     <li><a href="{{ site.baseurl }}/Questly/privacy-policy.html">Privacy Policy</a></li>
